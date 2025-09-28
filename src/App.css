@@ -1,0 +1,25 @@
+
+#root{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow-y: hidden;
+    
+}
+
+
+
+.main{
+    height: 22rem;
+    width: 18rem;
+    border: 1px solid black;
+    background-color: bisque;
+    overflow-y: auto;
+}
+
+.page{
+    margin: 5px;
+    border-bottom: 1px solid black;
+    height: 2rem;
+}
